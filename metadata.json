@@ -1,0 +1,5 @@
+{
+  "name": "HR Intellect - CV Analyzer MVP",
+  "description": "Herramienta interna para reclutadores que analiza CVs en PDF contra perfiles de puesto, generando dashboards basados estrictamente en evidencia mediante IA.",
+  "requestFramePermissions": []
+}
